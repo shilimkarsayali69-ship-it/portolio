@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sayali Sachin Shilimkar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.8);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #222;
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#00f5d4;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#fff;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00f5d4;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 10%;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero h2{
+    color:#00f5d4;
+    margin-top:10px;
+    height:30px;
+}
+
+.hero p{
+    max-width:600px;
+    margin:20px auto;
+    color:#ccc;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    margin:10px;
+    background:#00f5d4;
+    color:#000;
+    border-radius:30px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:120px 10% 80px;
+}
+
+.hero-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    width:100%;
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:400px;
+    object-fit:cover;
+    border-radius:20px;
+    border:3px solid #00f5d4;
+    box-shadow:0 15px 40px rgba(0,245,212,0.4);
+    transition:0.4s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.05);
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.hero-content h2{
+    color:#00f5d4;
+    margin-top:10px;
+    height:30px;
+}
+
+.hero-content p{
+    margin:20px 0;
+    color:#ccc;
+    line-height:1.6;
+}
+
+@media(max-width:900px){
+
+    .hero{
+        padding-top:140px;
+    }
+
+    .hero-container{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+
+    .hero-image{
+        width:100%;
+        display:flex;
+        justify-content:center;
+    }
+
+    .hero-image img{
+        width:220px;
+        height:auto;        /* IMPORTANT */
+        max-height:300px;   /* prevents overflow */
+        object-fit:cover;
+    }
+
+    .hero-content h1{
+        font-size:26px;
+    }
+
+    .hero-content h2{
+        font-size:18px;
+    }
+}
+.btn:hover{
+    background:#00c9aa;
+    transform:translateY(-3px);
+}
+
+/* SECTION */
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:32px;
+    color:#00f5d4;
+    margin-bottom:50px;
+}
+
+/* SKILLS */
+.skills-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap:30px;
+}
+
+.skill-card{
+    background: rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s ease;
+}
+
+.skill-card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,245,212,0.3);
+}
+
+.progress-bar{
+    background:#222;
+    height:12px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    height:100%;
+    background: linear-gradient(90deg,#00f5d4,#00c9aa);
+    border-radius:20px;
+    animation: load 2s ease-in-out;
+}
+
+@keyframes load{
+    from{width:0;}
+}
+
+/* EDUCATION */
+.education-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap:30px;
+}
+
+.edu-card{
+    background: rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.1);
+    text-align:center;
+    transition:0.4s ease;
+}
+
+.edu-card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,245,212,0.3);
+}
+
+.edu-card h3{
+    color:#00f5d4;
+    margin-bottom:15px;
+}
+
+/
+    #projects{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:34px;
+    color:#00f5d4;
+    margin-bottom:60px;
+}
+
+/* Category Title */
+.project-category{
+    margin-bottom:60px;
+}
+
+.project-category h3{
+    color:#ffffff;
+    margin-bottom:30px;
+    border-left:4px solid #00f5d4;
+    padding-left:15px;
+}
+
+/* Grid Layout */
+.project-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Project Box */
+.project-box{
+    background: rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    backdrop-filter: blur(8px);
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s;
+}
+
+.project-box:hover{
+    transform: translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,245,212,0.3);
+}
+
+.project-box h4{
+    color:#00f5d4;
+    margin-bottom:10px;
+}
+
+.project-box p{
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.project-box button{
+    padding:8px 18px;
+    border:none;
+    border-radius:20px;
+    background:#00f5d4;
+    color:#000;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.project-box button:hover{
+    background:#00c9aa;
+}
+
+/* CONTACT */
+.contact-card{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.1);
+    text-align:center;
+    max-width:600px;
+    margin:auto;
+}
+
+
+/* RESUME SECTION */
+#resume{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.resume-container{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.resume-card{
+    background: rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    width:400px;
+    backdrop-filter: blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s;
+}
+
+.resume-card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,245,212,0.4);
+}
+
+.resume-card h3{
+    color:#00f5d4;
+    margin-bottom:10px;
+}
+
+.resume-card p{
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+.resume-highlights{
+    list-style:none;
+    padding:0;
+    text-align:left;
+    margin-bottom:25px;
+}
+
+.resume-highlights li{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.resume-btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#00f5d4;
+    color:#000;
+    font-weight:bold;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:#00c9aa;
+}
+
+/* MOBILE NAVBAR */
+.menu-toggle{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+    color:#00f5d4;
+}
+
+@media(max-width:768px){
+
+    nav{
+        position:absolute;
+        top:70px;
+        right:0;
+        width:100%;
+        background:#111;
+        flex-direction:column;
+        align-items:center;
+        display:none;
+        padding:20px 0;
+        border-top:1px solid #222;
+    }
+
+    nav a{
+        margin:15px 0;
+        font-size:18px;
+    }
+
+    nav.active{
+        display:flex;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0a0a0a;
+    border-top:1px solid #222;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Sayali</div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <nav id="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="about">
+    <div class="hero-container">
+
+        <div class="hero-image">
+            <img src="image.png" alt="Sayali Profile">
+        </div>
+
+        <div class="hero-content">
+            <h1>Hi, I'm Sayali Sachin Shilimkar</h1>
+            <h2 id="typing"></h2>
+            <p>Passionate Frontend Developer building responsive and modern web applications.</p>
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn">Let's Connect</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Technical Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card"><h3>HTML</h3><div class="progress-bar"><div class="progress" style="width:95%;"></div></div></div>
+        <div class="skill-card"><h3>CSS</h3><div class="progress-bar"><div class="progress" style="width:90%;"></div></div></div>
+        <div class="skill-card"><h3>JavaScript</h3><div class="progress-bar"><div class="progress" style="width:85%;"></div></div></div>
+        <div class="skill-card"><h3>Bootstrap</h3><div class="progress-bar"><div class="progress" style="width:88%;"></div></div></div>
+        <div class="skill-card"><h3>React</h3><div class="progress-bar"><div class="progress" style="width:75%;"></div></div></div>
+        <div class="skill-card"><h3>Node.js</h3><div class="progress-bar"><div class="progress" style="width:70%;"></div></div></div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="education-container">
+        <div class="edu-card"><h3>Graduation In : BBA(CA)</h3><p>Huzurpaga Mahila Vanijya Mahavidyalaya, Pune</p><p>2023 – Present</p></div>
+        <div class="edu-card"><h3>12th (HSC)</h3><p>Completed in 2023</p>77.80%</div>
+        <div class="edu-card"><h3>10th (SSC)</h3><p>Completed in 2021</p>70.60%</div>
+    </div>
+</section>
+
+
+           
+        <!-- PROJECT SECTION -->
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <!-- HTML & CSS -->
+    <div class="project-category">
+        <h3>HTML & CSS Projects</h3>
+        <div class="project-grid">
+
+            <div class="project-box">
+                <h4>Personal Portfolio</h4>
+                <p>Responsive portfolio website with modern UI design.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-box">
+                <h4>Landing Page</h4>
+                <p>Creative business landing page with animations.</p>
+                <button>View Project</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap -->
+    <div class="project-category">
+        <h3>Bootstrap Projects</h3>
+        <div class="project-grid">
+
+            <div class="project-box">
+                <h4>YOGA Website </h4>
+                <p>Fully responsive tourism management system UI.</p>
+                <a href="https://shilimkarsayali69-ship-it.github.io/yoga1/">
+                <button>View Project</button>
+                </a>
+            </div>
+
+            <div class="project-box">
+                <h4>Hotel Booking Page</h4>
+                <p>Modern booking interface using Bootstrap 5.</p>
+                <button>View Project</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- React -->
+    <div class="project-category">
+        <h3>React Projects</h3>
+        <div class="project-grid">
+
+            <div class="project-box">
+                <h4>To-Do App (React)</h4>
+                <p>Dynamic task management application using React hooks.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-box">
+                <h4>Weather App</h4>
+                <p>Real-time weather application using API integration.</p>
+                <button>View Project</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Redux -->
+    <div class="project-category">
+        <h3>Redux Projects</h3>
+        <div class="project-grid">
+
+            <div class="project-box">
+                <h4>E-Commerce Cart</h4>
+                <p>Shopping cart system with Redux state management.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-box">
+                <h4>Authentication System</h4>
+                <p>Login & Register system with Redux store handling.</p>
+                <button>View Project</button>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- RESUME SECTION -->
+<section id="resume">
+    <h2 class="section-title">My Resume</h2>
+
+    <div class="resume-container">
+        <div class="resume-card">
+            <h3>Sayali Sachin Shilimkar</h3>
+            <p>Frontend Developer | MCA Student</p>
+
+            <ul class="resume-highlights">
+                <li>✔ Strong knowledge of HTML, CSS, Bootstrap</li>
+                <li>✔ React & Redux Projects Experience</li>
+                <li>✔ Responsive Web Design</li>
+                <li>✔ Modern UI Development</li>
+            </ul>
+
+            <a href="Resume.pdf" download class="resume-btn">
+                📄 Download Resume
+            </a>
+        </div>
+    </div>
+</section>
+         
+       
+
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-card">
+        <p>Email: shilimkarsaali69@gmail.com</p>
+         <a href="https://www.linkedin.com/in/sayali-shilimkar-83004239b">linkedin</a>
+        <p>Phone: +91 XXXXX XXXXX</p>
+        <p>Location: Pune, Maharashtra</p>
+    </div>
+</section>
+
+<footer>
+© 2026 Sayali Sachin Shilimkar | Portfolio
+</footer>
+
+<script>
+const text = ["Frontend Developer", "Web Designer", "UI Creator"];
+let count = 0, index = 0, currentText = "", letter = "";
+(function type(){
+    if(count === text.length){ count = 0; }
+    currentText = text[count];
+    letter = currentText.slice(0, ++index);
+    document.getElementById("typing").textContent = letter;
+    if(letter.length === currentText.length){
+        count++; index = 0; setTimeout(type, 1000);
+    } else { setTimeout(type, 100); }
+})();
+
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+    navbar.classList.toggle("active");
+});
+
+</script>
+
+</body>
+</html>
